@@ -1,0 +1,7 @@
+{
+  "name": "AppVue",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
